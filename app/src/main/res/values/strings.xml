@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym Tracker</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_workouts">Workouts</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_history">History</string>
+
+    <string name="cd_avatar">Profile and settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_pick_date">Pick a date</string>
+
+    <string name="today_label">TODAY\'S WORKOUT</string>
+    <string name="start_workout">START WORKOUT</string>
+    <string name="resume_workout">RESUME WORKOUT</string>
+    <string name="choose_workout">CHOOSE A WORKOUT</string>
+    <string name="rest_day_title">Rest day</string>
+    <string name="rest_day_subtitle">Recover well, or pick any workout you like.</string>
+    <string name="today_done_suffix">Completed today</string>
+    <string name="today_subtitle_format">%1$d exercises · %2$s</string>
+    <string name="in_progress_title">%1$s in progress</string>
+    <string name="in_progress_subtitle">%1$d of %2$d exercises done</string>
+    <string name="day_title_format">%1$s day</string>
+
+    <string name="stat_workouts">Workouts done</string>
+    <string name="stat_weight">Current weight (kg)</string>
+    <string name="weekly_progress">Weekly progress</string>
+    <string name="weekly_summary">%1$d of %2$d workouts</string>
+    <string name="weekly_hint_start">Finish a workout to start your week.</string>
+    <string name="weekly_hint_keep_going">Nice work, keep the streak going!</string>
+    <string name="weekly_hint_goal">Weekly goal reached. Great job!</string>
+    <string name="categories">Workout categories</string>
+
+    <string name="workouts_title">Workout Plans</string>
+    <string name="workouts_subtitle">Pick a muscle group to train</string>
+    <string name="exercise_count_format">%1$d exercises</string>
+
+    <string name="exercise_row_subtitle">%1$d sets × %2$d %3$s · %4$s</string>
+    <string name="sets_progress_format">%1$d/%2$d sets</string>
+    <string name="workout_in_progress">Workout in progress</string>
+    <string name="session_progress_format">%1$d of %2$d exercises completed</string>
+    <string name="finish_workout">Finish workout</string>
+    <string name="discard">Discard</string>
+
+    <string name="exercise_details">Exercise details</string>
+    <string name="stat_sets">Sets</string>
+    <string name="stat_reps">Target</string>
+    <string name="stat_weight_used">Weight</string>
+    <string name="weight_optional">Optional</string>
+    <string name="weight_kg_format">%1$s kg</string>
+    <string name="reps_value_format">%1$d %2$s</string>
+    <string name="about_exercise">About this exercise</string>
+    <string name="your_session">Your session</string>
+    <string name="sets_completed_format">Sets completed: %1$d / %2$d</string>
+    <string name="complete_set_format">Complete set %1$d</string>
+    <string name="all_sets_done">All sets done</string>
+    <string name="undo_set">Undo set</string>
+    <string name="mark_done">Mark exercise done</string>
+    <string name="mark_not_done">Mark as not done</string>
+    <string name="weight_used_hint">Weight used (kg, optional)</string>
+
+    <string name="confirm_start_title">Start a new workout?</string>
+    <string name="confirm_start_message">You have a %1$s workout in progress. Starting a new one will discard it.</string>
+    <string name="discard_and_start">Discard and start</string>
+    <string name="confirm_discard_title">Discard workout?</string>
+    <string name="confirm_discard_message">Your progress in this session will be lost.</string>
+    <string name="finish_partial_title">Finish workout?</string>
+    <string name="finish_partial_message">You completed %1$d of %2$d exercises. It will be saved as partially completed.</string>
+    <string name="finish">Finish</string>
+    <string name="keep_going">Keep going</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="workout_saved_title">Workout saved!</string>
+    <string name="workout_saved_message">Great session. It is now in your history and your dashboard has been updated.</string>
+    <string name="view_details">View details</string>
+    <string name="done">Done</string>
+    <string name="error_no_sets">Complete at least one set before finishing.</string>
+    <string name="error_save_workout">Could not save the workout. Please try again.</string>
+
+    <string name="progress_title">Progress</string>
+    <string name="progress_subtitle">Track your body weight over time</string>
+    <string name="log_weight">Log your weight</string>
+    <string name="weight_hint">Body weight (kg)</string>
+    <string name="date_hint">Date</string>
+    <string name="save_weight">Save weight</string>
+    <string name="stat_current">Current</string>
+    <string name="stat_start">Start</string>
+    <string name="stat_change">Change</string>
+    <string name="weight_trend">Weight trend</string>
+    <string name="weight_trend_subtitle">Your latest %1$d entries</string>
+    <string name="chart_empty_title">No chart yet</string>
+    <string name="chart_empty_message">Save your first weight entry to see your trend.</string>
+    <string name="weight_history">Weight history</string>
+    <string name="weight_history_empty">No weight entries yet.</string>
+    <string name="weight_saved">Weight saved</string>
+    <string name="error_save_weight">Could not save your weight. Please try again.</string>
+    <string name="error_future_date">You cannot log a weight for a future date.</string>
+    <string name="error_weight_empty">Enter your weight</string>
+    <string name="error_weight_invalid">Enter a valid number</string>
+    <string name="error_weight_range">Weight must be between %1$d and %2$d kg</string>
+    <string name="error_lift_range">Weight must be between 0 and %1$d kg</string>
+    <string name="delete_weight_title">Delete this entry?</string>
+    <string name="delete_weight_message">The weight entry for %1$s will be removed.</string>
+    <string name="delta_format">%1$s kg</string>
+
+    <string name="history_title">Workout History</string>
+    <string name="history_subtitle">Everything you have completed</string>
+    <string name="history_empty_title">No workouts yet</string>
+    <string name="history_empty_message">Finish your first workout and it will show up here.</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_partial">Partial</string>
+    <string name="history_meta_format">%1$d/%2$d exercises · %3$s</string>
+    <string name="history_detail_title">Workout details</string>
+    <string name="stat_duration">Duration</string>
+    <string name="stat_exercises">Exercises</string>
+    <string name="exercises_done">Exercises performed</string>
+    <string name="delete_workout">Delete workout</string>
+    <string name="delete_workout_title">Delete this workout?</string>
+    <string name="delete_workout_message">It will be removed from your history and statistics.</string>
+    <string name="session_exercise_format">%1$d/%2$d sets × %3$d %4$s</string>
+    <string name="session_exercise_weight_format">" · %1$s kg"</string>
+    <string name="not_found">This workout could not be found.</string>
+
+    <string name="profile_title">Your profile</string>
+    <string name="profile_name_hint">Your name</string>
+    <string name="error_name_empty">Please enter a name</string>
+    <string name="error_name_long">Name must be 24 characters or fewer</string>
+
+    <string name="empty_icon_description">Empty state illustration</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- Bottom navigation destinations (ids match the menu item ids) -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.gymtracker.app.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_home" />
+    <fragment
+        android:id="@+id/workoutsFragment"
+        android:name="com.gymtracker.app.ui.workouts.WorkoutsFragment"
+        android:label="@string/nav_workouts" />
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="com.gymtracker.app.ui.progress.ProgressFragment"
+        android:label="@string/nav_progress" />
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.gymtracker.app.ui.history.HistoryFragment"
+        android:label="@string/nav_history" />
+
+    <!-- Detail destinations (arguments are passed as a Bundle, see NavArgs) -->
+    <fragment
+        android:id="@+id/exerciseListFragment"
+        android:name="com.gymtracker.app.ui.workouts.ExerciseListFragment" />
+    <fragment
+        android:id="@+id/exerciseDetailFragment"
+        android:name="com.gymtracker.app.ui.workouts.ExerciseDetailFragment" />
+    <fragment
+        android:id="@+id/historyDetailFragment"
+        android:name="com.gymtracker.app.ui.history.HistoryDetailFragment" />
+</navigation>
